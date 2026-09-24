@@ -37,13 +37,18 @@ export function extractPrice(tags) {
 }
 
 /**
- * Format tool name by removing special characters
+ * Format tool name by removing markdown markers and ranking prefixes
+ * (e.g. `**#1: Manus IA**` -> `Manus IA`)
  * @param {string} name - Raw tool name
  * @returns {string} - Cleaned tool name
  */
 export function formatToolName(name) {
   if (!name) return 'Unknown Tool';
-  return name.replace(/#/g, '').trim();
+  return name
+    .replace(/\*\*/g, '')
+    .replace(/^#\d+(?:-\d+)?:?\s*/, '')
+    .replace(/#/g, '')
+    .trim();
 }
 
 /**

@@ -2,25 +2,118 @@
   "hero": {
     "title": "HERRAMIENTAS DE INTELIGENCIA ARTIFICIAL 2026",
     "subtitle": "Guía Completa, Detallada y Exhaustiva",
-    "metadata": {}
+    "metadata": {
+      "Versión": "3.0 - COMPLETA",
+      "Fecha": "Febrero 2026",
+      "Nivel": "Avanzado | Empresarial | Especializado",
+      "Propósito": "Referencia exhaustiva para construcción de productos y servicios con IA"
+    }
   },
-  "topTools": [],
-  "categories": [
+  "topTools": [
     {
-      "title": "Guía Completa, Detallada y Exhaustiva",
-      "content": []
+      "name": "#1: Manus IA ⚡ 🚀",
+      "tags": [
+        "Tipo: Agente Autónomo",
+        "Precio: 💰 Pago",
+        "Contexto: Ilimitado",
+        "Rating: 9.5/10",
+        "Dificultad: Media",
+        "Madurez: Beta"
+      ],
+      "url": "https://monica.im/manus",
+      "description": "#### **Descripción Completa**\nManus IA es una revolución en automatización empresarial. A diferencia de herramientas tradicionales que requieren supervisión humana, Manus actúa como un asistente autónomo que:\n- Planifica tareas complejas de múltiples pasos\n- Ejecuta acciones sin intervención humana\n- Itera y corrige sus propios errores\n- Entrega resultados finales, no solo sugerencias\n\n#### **Arquitectura Técnica**\n- Basado en agentes de IA con bucles de pensamiento-ejecución\n- Acceso a APIs externas y herramientas\n- Integración con bases de datos\n- Ejecución de código en múltiples lenguajes\n\n#### **Casos de Uso Detallados**\n\n**1. Automatización RR.HH.**\n- Screening automático de CV (análisis de 1000+ candidatos)\n- Programación de entrevistas\n- Generación de reportes de evaluación\n- Onboarding automatizado\n- **Ahorro:** 40 horas/mes | **ROI:** 500%\n\n**2. Análisis de Mercado**\n- Recopilación de datos de competidores\n- Análisis de tendencias\n- Generación de reportes estratégicos\n- Recomendaciones de posicionamiento\n- **Ahorro:** 80 horas/mes | **ROI:** 400%\n\n**3. Desarrollo de Software**\n- Generación de código desde especificaciones\n- Creación de tests automáticos\n- Despliegue a producción\n- Monitoreo y alertas\n- **Ahorro:** 120 horas/mes | **ROI:** 600%\n\n**4. Materiales Educativos**\n- Generación de cursos\n- Creación de cuestionarios\n- Generación de ejemplos\n- Adaptación personalizada\n- **Ahorro:** 60 horas/mes | **ROI:** 350%\n\n#### **Integración Técnica**\n```\nAPIs soportadas:\n- Google Workspace (Docs, Sheets, Drive)\n- Microsoft 365 (Word, Excel, Teams)\n- Salesforce (CRM automation)\n- HubSpot (Marketing automation)\n- Slack/Discord (Notificaciones)\n- GitHub (Desarrollo)\n- Jira (Project management)\n- Bases de datos: PostgreSQL, MongoDB, Firebase\n```\n\n#### **Limitaciones Conocidas**\n- Acceso limitado (Beta en Feb 2026)\n- Requiere API keys de terceros\n- Costo inicial alto\n- Curva de aprendizaje media\n\n#### **Alternativas Directas**\n- OpenClaw (Open source, más control)\n- AutoGPT (Más específico para código)\n- Zapier AI (Más limitado pero más simple)\n\n#### **Recomendación**\n✅ **Para empresas medianas a grandes buscando automatización profunda**\n❌ **No para pequeños proyectos o presupuestos limitados**\n\n\n---"
     },
     {
+      "name": "#2: Claude Opus 4.5 ⚡ (MEJOR PARA CÓDIGO)",
+      "tags": [
+        "Tipo: LLM",
+        "Precio: 💰 Pago ($20/mes)",
+        "Contexto: 200K tokens",
+        "Rating: 9.8/10",
+        "Dificultad: Media",
+        "Especialización: Programación"
+      ],
+      "url": "https://claude.ai/",
+      "description": "#### **Descripción Completa**\nConsiderado el mejor modelo para programación compleja en 2026. Claude Opus 4.5 destaca por:\n- Razonamiento paso a paso exhaustivo\n- Planeación antes de ejecutar\n- Mínima alucinación en hechos técnicos\n- Excelente para refactorización de código grande\n\n#### **Benchmarks Oficiales**\n- SWE-bench Verified: 80.9% (Líder de mercado)\n- HumanEval: 95.2%\n- MMLU: 98.3%\n- GSM8K: 99.1%\n\n#### **Casos de Uso Específicos**\n\n**1. Refactorización de Código**\n- Analiza codebase completo (200K tokens = ~50K líneas de código)\n- Identifica patrones problemáticos\n- Sugiere arquitectura mejorada\n- Genera código limpio y documentado\n- **Tiempo:** 4 horas vs 40 horas manual\n- **Mejora:** 35% mejor performance\n\n**2. Arquitectura Empresarial**\n- Diseño de sistemas distribuidos\n- Selección de tecnologías\n- Patrones de escalabilidad\n- Seguridad y compliance\n- **Costo:** $100 en tiempo Claude vs $5000 en consultores\n\n**3. Revisión de Seguridad**\n- Análisis de vulnerabilidades\n- Identificación de OWASP Top 10\n- Sugerencias de hardening\n- Testing de penetración teórico\n- **Detección:** 85% de vulnerabilidades\n\n**4. Documentación Técnica**\n- Generación automática de API docs\n- Creación de arquitectura docs\n- Manuales de usuario\n- README autodocumentados\n- **Tiempo:** 2 horas vs 20 horas manual\n\n#### **Integración Técnica**\n```\nIntegración nativa con:\n- VS Code (extensión)\n- Cursor IDE\n- ChatGPT Plus\n- Claude API (OpenAI-compatible)\n- GitHub Copilot complementario\n```\n\n#### **Limitaciones**\n- No puede ver código ejecutado en tiempo real\n- No puede hacer debugging interactivo\n- Limitado a 200K tokens (40K líneas de código máximo)\n- Respuestas lentas para prompts muy largos\n\n#### **Comparativa Directa: Claude vs GPT-5.2**\n\n| Aspecto | Claude 4.5 | GPT-5.2 |\n|---------|-----------|---------|\n| Código | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |\n| Creatividad | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |\n| Razonamiento | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |\n| Contexto | 200K | 400K |\n| Velocidad | Media | Rápida |\n| Precio | $20/mes | $20/mes |\n\n#### **Recomendación**\n✅ **Para programadores y arquitectos de software**\n✅ **Para auditorías de seguridad**\n❌ **No para creatividad pura (usa GPT-5.2)**\n\n\n---"
+    },
+    {
+      "name": "#3: GitHub Copilot ⚡",
+      "tags": [
+        "Tipo: IDE AI",
+        "Precio: 💰 $20/mes",
+        "Cobertura: 20+ lenguajes",
+        "Rating: 9.7/10",
+        "Dificultad: Fácil",
+        "Adopción: 1.2M+ desarrolladores"
+      ],
+      "url": "https://github.com/features/copilot",
+      "description": "#### **Descripción Completa**\nAsistente de código integrado que genera sugerencias en tiempo real mientras escribes. Entrena en GitHub y comprende patrones de código reales.\n\n#### **Características Destacadas**\n- **Autocompletado inteligente:** Completa líneas, funciones, bloques de código\n- **Chat integrado:** Explica código, sugiere refactorizaciones\n- **GitHub Copilot for Business:** Versión empresarial\n- **Slash commands:** /explain, /doc, /test, /fix\n\n#### **Casos de Uso**\n1. **Reducción de tiempo de desarrollo:** 35-40% más rápido\n2. **Generación de tests:** Crea tests automáticamente\n3. **Documentación automática:** Genera comentarios y docstrings\n4. **Aprendizaje de lenguajes:** Excelente para aprender nuevos idiomas\n5. **Boilerplate reduction:** Elimina código repetitivo\n\n#### **Lenguajes Soportados**\nPython, JavaScript, TypeScript, Ruby, Go, Java, C++, C#, C, CSS, HTML, PHP, Rust, SQL, Shell, Kotlin, Scala, Swift, Objective-C\n\n#### **Integración**\n- VS Code (oficial)\n- JetBrains IDEs (oficial)\n- GitHub.com (oficial)\n- Visual Studio (oficial)\n- Neovim, Emacs (plugins)\n\n#### **Limitaciones**\n- Requiere VS Code o IDE compatible\n- Sugerencias a veces genéricas\n- Puede generar código inseguro\n- Costo adicional ($20/mes)\n\n#### **Recomendación**\n✅ **Para todo desarrollador (ROI garantizado)**\n⚠️ **Validar siempre el código generado**\n\n\n---"
+    },
+    {
+      "name": "#4: GPT-5.2 ⚡ (MEJOR PARA RAZONAMIENTO)",
+      "tags": [
+        "Tipo: LLM",
+        "Precio: 💰 $20/mes",
+        "Contexto: 400K tokens",
+        "Rating: 9.6/10",
+        "Dificultad: Media",
+        "Especialización: Razonamiento"
+      ],
+      "description": "#### **Descripción Completa**\nEl modelo más versátil y poderoso de OpenAI. Destaca en razonamiento abstracto, matemáticas, y creatividad. Contexto de 400K tokens (100K palabras).\n\n#### **Capacidades Únicas**\n- Razonamiento matemático avanzado\n- Creación de estrategias complejas\n- Generación creativa sin restricciones\n- Análisis crítico profundo\n- Síntesis de información masiva\n\n#### **Casos de Uso**\n\n**1. Brainstorming Estratégico**\n- Generación de ideas de negocios\n- Análisis FODA detallado\n- Estrategia de go-to-market\n- Posicionamiento competitivo\n\n**2. Escritura Creativa**\n- Novelas, guiones, poesía\n- Marketing copy impactante\n- Blogs y artículos SEO\n- Historias y narrativas\n\n**3. Análisis Crítico**\n- Evaluación de tesis\n- Revisión de investigaciones\n- Análisis de impacto\n- Recomendaciones estratégicas\n\n**4. Resolución de Problemas Complejos**\n- Problemas matemáticos avanzados\n- Optimización de procesos\n- Modelado de escenarios\n- Análisis de riesgo\n\n#### **Comparativa: GPT-5.2 vs Claude 4.5**\n\nUsar **GPT-5.2** para: Creatividad, razonamiento abstracto, brainstorming  \nUsar **Claude 4.5** para: Código, análisis técnico, refactorización\n\n#### **Link:** https://openai.com/\n\n---"
+    },
+    {
+      "name": "#5-20: Resumen Rápido con Análisis",
+      "tags": [],
+      "description": "| # | Herramienta | Mejor Para | Precio | OS | Análisis |\n|---|------------|-----------|--------|----|----|\n| 5 | Gemini 3 Pro | Multimodal, contexto masivo | 💰 | ❌ | 1M tokens, ideal empresas |\n| 6 | OpenClaw | Automatización open source | 🆓 | ✅ | Alternativa a Manus, flexible |\n| 7 | Sider AI | Acceso multi-LLM | 💵 | ❌ | Una suscripción, todos los LLMs |\n| 8 | n8n | Automatización visual | 🔧 | ✅ | 400+ integraciones, no-code |\n| 9 | AppFlowy | Alternativa Notion | 🆓 | ✅ | Open source, autoalojable |\n| 10 | Joplin | Notas sincronizadas | 🆓 | ✅ | Privado, multiplataforma |\n| 11 | Ollama | LLM local privado | 🆓 | ✅ | Corre modelos offline |\n| 12 | Penpot | Diseño colaborativo | 🆓 | ✅ | Figma open source |\n| 13 | LangChain | Apps con LLMs | 🆓 | ✅ | Framework esencial |\n| 14 | Hugging Face | Modelos NLP | 🆓 | ✅ | 500K+ modelos preentrenados |\n| 15 | Stable Diffusion | Imágenes local | 🆓 | ✅ | Generación privada |\n| 16 | PyTorch | Deep learning | 🆓 | ✅ | Favorito investigación |\n| 17 | Cursor | IDE AI avanzado | 💰 | ❌ | Mejor que VS Code + Copilot |\n| 18 | Logseq | PKM avanzado | 🆓 | ✅ | Segunda cérebro digital |\n| 19 | Mistral | LLM open source | 🆓 | ✅ | Privacidad GDPR compliant |\n| 20 | Sora | Video IA | 💰 | ❌ | Generación video hiperrealista |\n\n---"
+    }
+  ],
+  "categories": [
+    {
       "title": "📑 TABLA DE CONTENIDOS COMPLETA",
-      "content": []
+      "content": [
+        {
+          "subtitle": "",
+          "text": [
+            "",
+            "1. [Introducción Detallada](#introducción-detallada)",
+            "2. [Top 20 Herramientas - Análisis Profundo](#-top-20-herramientas---análisis-profundo)",
+            "3. [Modelos de Lenguaje & IA Autónoma](#modelos-de-lenguaje--ia-autónoma)",
+            "4. [Generación de Contenido](#generación-de-contenido)",
+            "5. [Desarrollo & Programación](#desarrollo--programación)",
+            "6. [Automatización & Flujos](#automatización--flujos-de-trabajo)",
+            "7. [Gestión de Proyectos & Productividad](#gestión-de-proyectos--productividad)",
+            "8. [Análisis de Datos & BI](#análisis-de-datos--bi)",
+            "9. [Comunicación & Colaboración](#comunicación--colaboración)",
+            "10. [Seguridad & Privacidad](#seguridad--privacidad)",
+            "11. [Herramientas Emergentes 2026](#herramientas-emergentes-2026)",
+            "12. [Cómo Empezar](#cómo-empezar)",
+            "13. [Roadmap Profesional](#roadmap-profesional)",
+            "14. [Guía de Instalación Detallada](#guía-de-instalación-detallada)",
+            "15. [Matriz de Integración Completa](#matriz-de-integración-completa)",
+            "16. [Casos de Uso Avanzados](#casos-de-uso-avanzados)",
+            "17. [Comparativas Herramienta a Herramienta](#comparativas-herramienta-a-herramienta)",
+            "18. [Estimador de Presupuesto](#estimador-de-presupuesto)",
+            "19. [Glosario Exhaustivo](#glosario-exhaustivo)",
+            "20. [Trampas Comunes y Soluciones](#trampas-comunes-y-soluciones)",
+            "",
+            "---",
+            ""
+          ]
+        }
+      ]
     },
     {
       "title": "🎯 INTRODUCCIÓN DETALLADA",
       "content": [
         {
-          "subtitle": "**El Panorama de IA en 2026**",
+          "subtitle": "",
           "text": [
-            "### **El Panorama de IA en 2026**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "El Panorama de IA en 2026",
+          "text": [
             "",
             "El ecosistema de inteligencia artificial ha evolucionado de forma explosiva. Hace 2 años, ChatGPT revolucionó el acceso a LLMs. Hoy en 2026, disponemos de 91+ herramientas especializadas, cada una optimizada para casos de uso específicos.",
             "",
@@ -36,9 +129,8 @@
           ]
         },
         {
-          "subtitle": "**Por Qué Esta Guía**",
+          "subtitle": "Por Qué Esta Guía",
           "text": [
-            "### **Por Qué Esta Guía**",
             "",
             "Navegar 91+ opciones es abrumador. Esta guía proporciona:",
             "- ✅ Evaluación exhaustiva de cada herramienta",
@@ -52,13 +144,12 @@
           ]
         },
         {
-          "subtitle": "**Cómo Usar Esta Guía**",
+          "subtitle": "Cómo Usar Esta Guía",
           "text": [
-            "### **Cómo Usar Esta Guía**",
             "",
-            "**Para principiantes:** Lee \"Cómo Empezar\" + Roadmap básico",
-            "**Para profesionales:** Salta a tu categoría + Matriz de integración",
-            "**Para empresas:** Lee todo + Casos de uso avanzados + Estimador de presupuesto",
+            "**Para principiantes:** Lee \"Cómo Empezar\" + Roadmap básico  ",
+            "**Para profesionales:** Salta a tu categoría + Matriz de integración  ",
+            "**Para empresas:** Lee todo + Casos de uso avanzados + Estimador de presupuesto  ",
             "**Para tomadores de decisión:** Lee Top 20 + Comparativas + Estimador",
             "",
             "---",
@@ -71,9 +162,14 @@
       "title": "🧠 MODELOS DE LENGUAJE & IA AUTÓNOMA",
       "content": [
         {
-          "subtitle": "**Agentes Autónomos - Análisis Comparativo**",
+          "subtitle": "",
           "text": [
-            "### **Agentes Autónomos - Análisis Comparativo**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "Agentes Autónomos - Análisis Comparativo",
+          "text": [
             "",
             "| Característica | Manus IA | OpenClaw | AutoGPT |",
             "|---------------|----------|----------|---------|",
@@ -94,9 +190,14 @@
       "title": "🎨 GENERACIÓN DE CONTENIDO",
       "content": [
         {
-          "subtitle": "**Ecosistema Completo de Generación**",
+          "subtitle": "",
           "text": [
-            "### **Ecosistema Completo de Generación**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "Ecosistema Completo de Generación",
+          "text": [
             "",
             "#### **Texto (Análisis Profundo)**",
             "",
@@ -147,9 +248,14 @@
       "title": "💻 DESARROLLO & PROGRAMACIÓN",
       "content": [
         {
-          "subtitle": "**Stack Completo para Desarrollo**",
+          "subtitle": "",
           "text": [
-            "### **Stack Completo para Desarrollo**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "Stack Completo para Desarrollo",
+          "text": [
             "",
             "#### **El Cuarteto Perfecto 2026**",
             "",
@@ -161,13 +267,13 @@
             "**Workflow Completo:**",
             "```",
             "Idea → GitHub Copilot (Scaffolding)",
-            "→ Claude Opus 4.5 (Arquitectura)",
-            "→ PyTorch (Modelos ML)",
-            "→ LangChain (Integración)",
-            "→ Jest/Vitest (Testing)",
-            "→ GitHub Actions (CI/CD)",
-            "→ SeleniumBase (Validación)",
-            "→ Sora (Documentación video)",
+            "     → Claude Opus 4.5 (Arquitectura)",
+            "     → PyTorch (Modelos ML)",
+            "     → LangChain (Integración)",
+            "     → Jest/Vitest (Testing)",
+            "     → GitHub Actions (CI/CD)",
+            "     → SeleniumBase (Validación)",
+            "     → Sora (Documentación video)",
             "```",
             "",
             "#### **Frameworks ML - Guía de Selección**",
@@ -198,34 +304,38 @@
       "title": "🔄 AUTOMATIZACIÓN & FLUJOS DE TRABAJO",
       "content": [
         {
-          "subtitle": "**La Pila de Automatización 2026**",
+          "subtitle": "",
           "text": [
-            "### **La Pila de Automatización 2026**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "La Pila de Automatización 2026",
+          "text": [
             "",
             "#### **Nivel 1: Sin Código (No-Code)**",
-            "**Herramientas:** n8n, Zapier, Make.com",
-            "**Casos de uso:** Integraciones simples, flujos básicos",
-            "**Tiempo de implementación:** 2-4 horas",
+            "**Herramientas:** n8n, Zapier, Make.com  ",
+            "**Casos de uso:** Integraciones simples, flujos básicos  ",
+            "**Tiempo de implementación:** 2-4 horas  ",
             "**Costo:** $0-50/mes",
             "",
             "#### **Nivel 2: Bajo Código (Low-Code)**",
-            "**Herramientas:** n8n avanzado, OpenClaw, GitHub Actions",
-            "**Casos de uso:** Flujos complejos, 50% código",
-            "**Tiempo de implementación:** 1-2 semanas",
+            "**Herramientas:** n8n avanzado, OpenClaw, GitHub Actions  ",
+            "**Casos de uso:** Flujos complejos, 50% código  ",
+            "**Tiempo de implementación:** 1-2 semanas  ",
             "**Costo:** $0-100/mes",
             "",
             "#### **Nivel 3: Código + Agentes**",
-            "**Herramientas:** Manus IA, OpenClaw avanzado, Custom code",
-            "**Casos de uso:** Automatización inteligente, decisiones dinámicas",
-            "**Tiempo de implementación:** 2-4 semanas",
+            "**Herramientas:** Manus IA, OpenClaw avanzado, Custom code  ",
+            "**Casos de uso:** Automatización inteligente, decisiones dinámicas  ",
+            "**Tiempo de implementación:** 2-4 semanas  ",
             "**Costo:** $50-500/mes",
             ""
           ]
         },
         {
-          "subtitle": "**Matriz de Selección: ¿Cuál herramienta usar?**",
+          "subtitle": "Matriz de Selección: ¿Cuál herramienta usar?",
           "text": [
-            "### **Matriz de Selección: ¿Cuál herramienta usar?**",
             "",
             "| Complejidad | Herramienta | Costo | Tiempo | Flexibilidad | Integración |",
             "|------------|-----------|-------|--------|-------------|-------------|",
@@ -245,9 +355,14 @@
       "title": "📊 GESTIÓN DE PROYECTOS & PRODUCTIVIDAD",
       "content": [
         {
-          "subtitle": "**El Stack de Productividad Perfecto**",
+          "subtitle": "",
           "text": [
-            "### **El Stack de Productividad Perfecto**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "El Stack de Productividad Perfecto",
+          "text": [
             "",
             "#### **Para Solopreneurs**",
             "```",
@@ -300,9 +415,14 @@
       "title": "💰 ESTIMADOR DE PRESUPUESTO",
       "content": [
         {
-          "subtitle": "**Stacks Precalculados**",
+          "subtitle": "",
           "text": [
-            "### **Stacks Precalculados**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "Stacks Precalculados",
+          "text": [
             "",
             "#### **Stack Básico ($40/mes)**",
             "- GitHub Copilot: $20/mes",
@@ -337,9 +457,14 @@
       "title": "🚀 ROADMAP PROFESIONAL (Detallado)",
       "content": [
         {
-          "subtitle": "**Mes 1: Fundamentos**",
+          "subtitle": "",
           "text": [
-            "### **Mes 1: Fundamentos**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "Mes 1: Fundamentos",
+          "text": [
             "",
             "**Semana 1-2:**",
             "- ✅ Aprender conceptos (IA, LLM, APIs, Automatización)",
@@ -360,9 +485,8 @@
           ]
         },
         {
-          "subtitle": "**Mes 2: Automatización**",
+          "subtitle": "Mes 2: Automatización",
           "text": [
-            "### **Mes 2: Automatización**",
             "",
             "**Semana 1-2:**",
             "- ✅ Crear flujos simples en n8n (GitHub → Slack)",
@@ -383,9 +507,8 @@
           ]
         },
         {
-          "subtitle": "**Mes 3: Especialización**",
+          "subtitle": "Mes 3: Especialización",
           "text": [
-            "### **Mes 3: Especialización**",
             "",
             "**Semana 1-2:**",
             "- ✅ Usar Claude para refactorización grande",
@@ -410,12 +533,125 @@
       ]
     },
     {
+      "title": "🎓 GLOSARIO EXHAUSTIVO",
+      "content": [
+        {
+          "subtitle": "",
+          "text": [
+            ""
+          ]
+        },
+        {
+          "subtitle": "Términos Fundamentales",
+          "text": [
+            "",
+            "**IA (Inteligencia Artificial)**",
+            "Capacidad de máquinas para realizar tareas que normalmente requieren inteligencia humana. Incluye aprendizaje, razonamiento, reconocimiento de patrones, toma de decisiones.",
+            "",
+            "**LLM (Large Language Model)**",
+            "Modelo de lenguaje entrenado con miles de millones de parámetros en textos masivos. Puede generar texto, responder preguntas, escribir código, analizar contenido.",
+            "*Ejemplos:* GPT-5.2, Claude 4.5, Gemini 3, LLaMA, Mistral",
+            "",
+            "**API (Application Programming Interface)**",
+            "Interfaz que permite que diferentes aplicaciones se comuniquen entre sí. Envías una solicitud, recibes una respuesta.",
+            "*Ejemplo:* API de OpenAI permite que tu app use GPT",
+            "",
+            "**Token**",
+            "Unidad pequeña de texto (aproximadamente 4 caracteres). Los LLMs procesan texto en tokens.",
+            "*Referencia:* 1000 tokens ≈ 750 palabras",
+            "",
+            "**Contexto (Context Window)**",
+            "Cantidad de información que un LLM puede procesar de una vez.",
+            "- GPT-5.2: 400K tokens (100K palabras)",
+            "- Claude Opus: 200K tokens (50K palabras)",
+            "- Gemini 3: 1M tokens (250K palabras)",
+            "",
+            "**RAG (Retrieval-Augmented Generation)**",
+            "Técnica que combina búsqueda de información + generación de texto. El LLM busca información relevante antes de responder.",
+            "*Beneficio:* Respuestas más precisas y actualizadas",
+            "",
+            "**Fine-tuning**",
+            "Entrenar un modelo preexistente con tus datos específicos. Mejora rendimiento en tu dominio.",
+            "*Costo:* $100-1000 típicamente",
+            "",
+            "**Agente IA**",
+            "Programa que toma decisiones autónomas, accede a herramientas, ejecuta acciones, itera hasta completar objetivo.",
+            "*Ejemplo:* Manus IA, OpenClaw, AutoGPT",
+            "",
+            "**Embedding (Incrustación)**",
+            "Representación numérica de texto/imagen que permite comparar similitud semántica.",
+            "*Uso:* RAG, búsqueda semántica, clasificación",
+            "",
+            "**Pipeline (Tubería)**",
+            "Serie de pasos conectados que procesan datos de forma secuencial.",
+            "*Ejemplo:* Datos → Limpieza → Análisis → Visualización → Reporte",
+            "",
+            "**Webhook**",
+            "URL que recibe notificaciones automáticas cuando ocurren eventos.",
+            "*Ejemplo:* GitHub envía webhook a tu servidor cuando hay nuevo push",
+            "",
+            "**Docker**",
+            "Contenedor que empaqueta tu aplicación con todas sus dependencias. Se ejecuta igual en cualquier máquina.",
+            "*Beneficio:* \"Funciona en mi máquina\" → \"Funciona en todo lado\"",
+            "",
+            "**Git / GitHub**",
+            "Control de versiones y colaboración de código. Guarda historial de cambios.",
+            "*Alternativa:* GitLab, Bitbucket",
+            "",
+            "**Integración**",
+            "Conexión entre dos herramientas para que compartan datos automáticamente.",
+            "*Ejemplo:* GitHub → n8n → Slack (notificaciones automáticas PR)",
+            "",
+            "**CI/CD (Integración Continua / Despliegue Continuo)**",
+            "Automatización que compila, testa y despliega código automáticamente.",
+            "*Herramientas:* GitHub Actions, Jenkins, GitLab CI",
+            "",
+            "**Markdown**",
+            "Formato de texto simple que se convierte a HTML. Fácil de leer y escribir.",
+            "*Ventaja:* Compatible con GitHub, documentación, blogs",
+            "",
+            "**Multimodal**",
+            "Modelo que procesa múltiples tipos de datos: texto, imagen, audio, video simultáneamente.",
+            "*Ejemplo:* Gemini 3 Pro (procesa todo)",
+            "",
+            "**Self-hosted / Autoalojado**",
+            "Software que ejecutas en tu propio servidor en lugar de usar servicio cloud.",
+            "*Ventajas:* Privacidad, control, costo a largo plazo",
+            "",
+            "**Freemium**",
+            "Modelo de negocio con versión gratuita limitada y pago para características avanzadas.",
+            "*Ejemplo:* n8n, Sider AI, Metabase",
+            "",
+            "**Open Source (Código Abierto)**",
+            "Software cuyo código fuente es público y puede ser modificado libremente.",
+            "*Licencia común:* MIT, Apache 2.0, GPL",
+            "",
+            "**Hallucination (Alucinación)**",
+            "Cuando un LLM genera información falsa con confianza (inventa hechos).",
+            "*Solución:* RAG, fact-checking, fine-tuning",
+            "",
+            "**Prompt Engineering**",
+            "Arte de escribir prompts efectivos para obtener mejores respuestas de LLMs.",
+            "*Técnicas:* Few-shot, chain-of-thought, role-playing",
+            "",
+            "---",
+            ""
+          ]
+        }
+      ]
+    },
+    {
       "title": "⚠️ TRAMPAS COMUNES Y SOLUCIONES",
       "content": [
         {
-          "subtitle": "**Trampa #1: \"Necesito todas las herramientas\"**",
+          "subtitle": "",
           "text": [
-            "### **Trampa #1: \"Necesito todas las herramientas\"**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "Trampa #1: \"Necesito todas las herramientas\"",
+          "text": [
             "",
             "**Síntoma:** Subscripción a 15+ herramientas, usando 20% de funcionalidad",
             "",
@@ -434,9 +670,8 @@
           ]
         },
         {
-          "subtitle": "**Trampa #2: \"Los LLMs siempre están correctos\"**",
+          "subtitle": "Trampa #2: \"Los LLMs siempre están correctos\"",
           "text": [
-            "### **Trampa #2: \"Los LLMs siempre están correctos\"**",
             "",
             "**Síntoma:** Implementar código de ChatGPT sin revisar",
             "",
@@ -461,9 +696,8 @@
           ]
         },
         {
-          "subtitle": "**Trampa #3: \"Mi caso de uso es único\"**",
+          "subtitle": "Trampa #3: \"Mi caso de uso es único\"",
           "text": [
-            "### **Trampa #3: \"Mi caso de uso es único\"**",
             "",
             "**Síntoma:** No encontrar herramientas que encajen exactamente",
             "",
@@ -479,9 +713,8 @@
           ]
         },
         {
-          "subtitle": "**Trampa #4: \"Gratuito siempre es mejor\"**",
+          "subtitle": "Trampa #4: \"Gratuito siempre es mejor\"",
           "text": [
-            "### **Trampa #4: \"Gratuito siempre es mejor\"**",
             "",
             "**Trampa:** Usar herramientas gratuitas que requieren mantenimiento constante",
             "",
@@ -494,10 +727,10 @@
             "**Análisis:**",
             "```",
             "Herramienta Gratuita: $0/mes + 10h setup + 5h/mes mantenimiento",
-            "= ~$3000/año + tiempo",
+            "                   = ~$3000/año + tiempo",
             "",
             "Herramienta Pago: $50/mes + 1h setup + 0h mantenimiento",
-            "= $650/año en dinero",
+            "                = $650/año en dinero",
             "",
             "ROI: Pago es mejor si tu tiempo vale >$130/h",
             "```",
@@ -509,9 +742,8 @@
           ]
         },
         {
-          "subtitle": "**Trampa #5: \"No necesito aprender a integrar\"**",
+          "subtitle": "Trampa #5: \"No necesito aprender a integrar\"",
           "text": [
-            "### **Trampa #5: \"No necesito aprender a integrar\"**",
             "",
             "**Realidad:** 80% del valor viene de integraciones, no de herramientas individuales",
             "",
@@ -533,9 +765,8 @@
           ]
         },
         {
-          "subtitle": "**Trampa #6: \"Open source es siempre más barato\"**",
+          "subtitle": "Trampa #6: \"Open source es siempre más barato\"",
           "text": [
-            "### **Trampa #6: \"Open source es siempre más barato\"**",
             "",
             "**Realidad:** Open source + hosting + mantenimiento puede ser más caro",
             "",
@@ -563,9 +794,8 @@
           ]
         },
         {
-          "subtitle": "**Trampa #7: \"Los benchmarks reflejan mi caso\"**",
+          "subtitle": "Trampa #7: \"Los benchmarks reflejan mi caso\"",
           "text": [
-            "### **Trampa #7: \"Los benchmarks reflejan mi caso\"**",
             "",
             "**Realidad:** SWE-bench, MMLU, etc. no reflejan tu trabajo específico",
             "",
@@ -589,9 +819,14 @@
       "title": "📖 RECURSOS ADICIONALES",
       "content": [
         {
-          "subtitle": "**Documentación Oficial**",
+          "subtitle": "",
           "text": [
-            "### **Documentación Oficial**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "Documentación Oficial",
+          "text": [
             "- **LangChain:** https://python.langchain.com/",
             "- **Hugging Face:** https://huggingface.co/docs",
             "- **PyTorch:** https://pytorch.org/docs/",
@@ -602,9 +837,8 @@
           ]
         },
         {
-          "subtitle": "**Guías y Tutoriales**",
+          "subtitle": "Guías y Tutoriales",
           "text": [
-            "### **Guías y Tutoriales**",
             "- **Awesome-AI:** https://github.com/openbestof/awesome-ai",
             "- **Prompt Engineering:** https://github.com/dair-ai/Prompt-Engineering-Guide",
             "- **Awesome Generative AI:** https://github.com/aishwaryanr/awesome-generative-ai-guide",
@@ -613,9 +847,8 @@
           ]
         },
         {
-          "subtitle": "**Comunidades**",
+          "subtitle": "Comunidades",
           "text": [
-            "### **Comunidades**",
             "- **GitHub Discussions**",
             "- **Stack Overflow** (tags: langchain, pytorch, etc)",
             "- **Discord:** LangChain, Hugging Face, PyTorch",
@@ -631,9 +864,14 @@
       "title": "✨ CONCLUSIÓN FINAL",
       "content": [
         {
-          "subtitle": "**Lo Más Importante**",
+          "subtitle": "",
           "text": [
-            "### **Lo Más Importante**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "Lo Más Importante",
+          "text": [
             "",
             "1. **No aprendas todo:** Especialízate en 3-5 herramientas",
             "2. **Integra correctamente:** El valor viene de las conexiones",
@@ -644,9 +882,8 @@
           ]
         },
         {
-          "subtitle": "**Tu Camino Recomendado**",
+          "subtitle": "Tu Camino Recomendado",
           "text": [
-            "### **Tu Camino Recomendado**",
             "",
             "**Mes 1:** Aprende 1 LLM (Claude o GPT) + 1 IDE (Copilot) + 1 Gestor (AppFlowy)",
             "",
@@ -659,9 +896,8 @@
           ]
         },
         {
-          "subtitle": "**Filosofía**",
+          "subtitle": "Filosofía",
           "text": [
-            "### **Filosofía**",
             "",
             "> \"La mejor herramienta es aquella que:",
             "> 1. Resuelve tu problema específico",
@@ -671,10 +907,10 @@
             "",
             "---",
             "",
-            "**Última actualización:** Febrero 2026",
-            "**Versión:** 3.0 - Completa y Detallada",
-            "**Autor:** Marcos Inzaurralde",
-            "**Licencia:** Creative Commons BY-SA 4.0",
+            "**Última actualización:** Febrero 2026  ",
+            "**Versión:** 3.0 - Completa y Detallada  ",
+            "**Autor:** Marcos Inzaurralde  ",
+            "**Licencia:** Creative Commons BY-SA 4.0  ",
             "**Página web:** Para feedback y actualizaciones",
             "",
             "---",
@@ -687,9 +923,14 @@
       "title": "📎 APÉNDICES",
       "content": [
         {
-          "subtitle": "**Apéndice A: Comandos Útiles**",
+          "subtitle": "",
           "text": [
-            "### **Apéndice A: Comandos Útiles**",
+            ""
+          ]
+        },
+        {
+          "subtitle": "Apéndice A: Comandos Útiles",
+          "text": [
             "",
             "```bash",
             "# Instalar n8n local",
@@ -714,9 +955,8 @@
           ]
         },
         {
-          "subtitle": "**Apéndice B: Links Rápidos de Descarga**",
+          "subtitle": "Apéndice B: Links Rápidos de Descarga",
           "text": [
-            "### **Apéndice B: Links Rápidos de Descarga**",
             "",
             "- **GitHub:** https://github.com/",
             "- **VS Code:** https://code.visualstudio.com/",
@@ -728,9 +968,8 @@
           ]
         },
         {
-          "subtitle": "**Apéndice C: Tabla de Precios Comparativa Completa**",
+          "subtitle": "Apéndice C: Tabla de Precios Comparativa Completa",
           "text": [
-            "### **Apéndice C: Tabla de Precios Comparativa Completa**",
             "",
             "| Herramienta | Gratuito | Freemium | Pago | Inicio |",
             "|------------|----------|----------|------|--------|",

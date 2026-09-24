@@ -1,4 +1,5 @@
 import React from 'react';
+// eslint-disable-next-line no-unused-vars -- false positive: `motion` is used as `<motion.div>` below
 import { motion } from 'framer-motion';
 
 export function Hero({ title, subtitle, metadata }) {

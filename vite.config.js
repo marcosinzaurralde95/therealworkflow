@@ -5,14 +5,8 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   plugins: [react()],
   build: {
-    // Enable minification for production
-    minify: 'terser',
-    terserOptions: {
-      compress: {
-        drop_console: true,
-        drop_debugger: true,
-      },
-    },
+    // esbuild is bundled with Vite (no extra dependency needed, unlike terser)
+    minify: 'esbuild',
     // Code splitting for better performance
     rollupOptions: {
       output: {
@@ -29,8 +23,21 @@ export default defineConfig({
     // Generate sourcemaps for debugging
     sourcemap: false,
   },
+  esbuild: {
+    // Strip console.* and debugger statements in production builds
+    drop: ['console', 'debugger'],
+  },
   // Optimize dependencies
   optimizeDeps: {
     include: ['react', 'react-dom', 'framer-motion', 'lucide-react'],
+  },
+  // Dev server: listen on all interfaces for container/sandbox previews
+  server: {
+    host: '0.0.0.0',
+    allowedHosts: ['.e2b.app'],
+  },
+  preview: {
+    host: '0.0.0.0',
+    allowedHosts: ['.e2b.app'],
   },
 });

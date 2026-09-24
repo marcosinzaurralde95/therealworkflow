@@ -67,12 +67,12 @@ export function useDebounce(value, delay = 300) {
  * @returns {{ isDark: boolean, toggle: () => void }}
  */
 export function useDarkMode() {
-  const [isDark, setIsDark] = useState(true);
-
-  useEffect(() => {
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    setIsDark(prefersDark);
-  }, []);
+  // Lazy initializer reads the media query once, avoiding setState in an effect.
+  const [isDark, setIsDark] = useState(() =>
+    typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+      ? window.matchMedia('(prefers-color-scheme: dark)').matches
+      : true,
+  );
 
   const toggle = () => setIsDark(prev => !prev);
 

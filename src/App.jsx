@@ -1,15 +1,11 @@
-import React, { Suspense, lazy } from 'react';
+import React from 'react';
 import { Layout } from './components/Layout';
 import { Hero } from './components/Hero';
 import { ToolGrid } from './components/ToolGrid';
 import { Section } from './components/Section';
 import { ErrorBoundary } from './components/ErrorBoundary';
-import { PageLoader } from './components/ui/Skeleton';
 import content from './data/content.json';
 import { validateContentData, getDefaultContent } from './utils/helpers';
-
-// Lazy load heavy components for better performance
-const MarkdownRenderer = lazy(() => import('./components/MarkdownRenderer').then(module => ({ default: module.MarkdownRenderer })));
 
 function App() {
   // Validate content data and use defaults if invalid

@@ -1,4 +1,3 @@
-
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -9,122 +8,169 @@ const __dirname = path.dirname(__filename);
 const rawPath = path.join(__dirname, '../src/data/raw.md');
 const outputPath = path.join(__dirname, '../src/data/content.json');
 
+const HERO_TITLE = 'HERRAMIENTAS DE INTELIGENCIA ARTIFICIAL 2026';
+const HERO_SUBTITLE = 'Guía Completa, Detallada y Exhaustiva';
+
+const data = {
+  hero: {
+    title: HERO_TITLE,
+    subtitle: HERO_SUBTITLE,
+    metadata: {},
+  },
+  topTools: [],
+  categories: [],
+  // Reserved for a future structured glossary view. The glossary content
+  // is currently published as a regular category so nothing is lost.
+  glossary: [],
+};
+
 const content = fs.readFileSync(rawPath, 'utf-8');
 const lines = content.split('\n');
 
-const data = {
-    hero: {
-        title: "HERRAMIENTAS DE INTELIGENCIA ARTIFICIAL 2026",
-        subtitle: "Guía Completa, Detallada y Exhaustiva",
-        metadata: {}
-    },
-    topTools: [],
-    categories: [],
-    glossary: []
-};
+// --- Helpers ---------------------------------------------------------------
 
-let currentSection = null;
+/** Remove markdown bold markers: `**foo**` -> `foo` */
+const stripBold = (s) => s.replace(/\*\*/g, '').trim();
+
+const isH1 = (line) => /^#\s+/.test(line);
+const isH2 = (line) => /^##\s+/.test(line);
+const isH3 = (line) => /^###\s+/.test(line);
+
+/** Parse a `**Key:** value` meta fragment (used in tool header lines). */
+function parseMetaFragment(fragment) {
+  const match = fragment.trim().match(/^\*\*(.+?):\*\*\s*(.+)$/);
+  if (!match) return null;
+  return { key: stripBold(match[1]), value: stripBold(match[2]) };
+}
+
+// --- Parser state ----------------------------------------------------------
+
+let mode = 'header'; // 'header' | 'topTools' | 'category'
 let currentTool = null;
-let buffer = [];
+let currentCategory = null;
+let currentBlock = null;
 
-function parseMetadata(line) {
-    const [key, value] = line.split(':').map(s => s.trim());
-    if (key && value) {
-        data.hero.metadata[key.replace('**', '').replace('**', '')] = value;
-    }
+function pushCurrentTool() {
+  if (!currentTool) return;
+  currentTool.description = currentTool.details.join('\n').trim();
+  delete currentTool.details;
+  data.topTools.push(currentTool);
+  currentTool = null;
 }
 
-let inTopTools = false;
-let inCategory = false;
-let categoryName = "";
-
-lines.forEach(line => {
-    const trimmed = line.trim();
-
-    // Metadata parsing at the start
-    if (trimmed.startsWith('**') && !inTopTools && !inCategory) {
-        parseMetadata(trimmed);
-        return;
-    }
-
-    // Section Headers
-    if (trimmed.startsWith('## ')) {
-        const title = trimmed.replace('## ', '').trim();
-
-        if (title.includes('TOP 20 HERRAMIENTAS')) {
-            inTopTools = true;
-            inCategory = false;
-        } else if (title.includes('GLOSARIO')) {
-            inTopTools = false;
-            inCategory = false;
-            // Handle glossary separately if needed, for now just skip strictly structured parsing
-        } else {
-            inTopTools = false;
-            inCategory = true;
-            categoryName = title.replace(/^[^\w]+/, ''); // Remove leading emojis/numbers
-            data.categories.push({
-                title: title,
-                content: []
-            });
-        }
-    }
-
-    // Tool Parsing (H3)
-    if (trimmed.startsWith('### ')) {
-        const title = trimmed.replace('### ', '').trim();
-
-        // If it's a tool in Top 20
-        if (inTopTools && title.startsWith('#')) {
-            if (currentTool) {
-                // Save previous tool
-                data.topTools.push(currentTool);
-            }
-            currentTool = {
-                name: title,
-                details: [],
-                tags: []
-            };
-        } else if (inCategory) {
-            // It's a sub-section in a category
-            const currentCat = data.categories[data.categories.length - 1];
-            currentCat.content.push({
-                subtitle: title,
-                text: []
-            });
-        }
-    }
-
-    // Content Parsing
-    if (inTopTools && currentTool) {
-        if (!trimmed.startsWith('###')) {
-            currentTool.details.push(trimmed);
-            // Extract tags crudely
-            if (trimmed.includes('**Tipo:**')) {
-                const parts = trimmed.split('|');
-                parts.forEach(p => {
-                    const [k, v] = p.split(':');
-                    if (v) currentTool.tags.push(v.trim());
-                });
-            }
-        }
-    } else if (inCategory) {
-        const currentCat = data.categories[data.categories.length - 1];
-        if (currentCat && currentCat.content.length > 0) {
-            currentCat.content[currentCat.content.length - 1].text.push(trimmed);
-        }
-    }
-});
-
-// Push last tool
-if (currentTool) {
-    data.topTools.push(currentTool);
+/** Ensure the current category has a block to receive content lines. */
+function ensureBlock() {
+  if (!currentCategory) return null;
+  if (!currentBlock) {
+    currentBlock = { subtitle: '', text: [] };
+    currentCategory.content.push(currentBlock);
+  }
+  return currentBlock;
 }
 
-// Clean up tool details
-data.topTools.forEach(tool => {
-    tool.description = tool.details.join('\n').trim();
-});
+// --- Main loop ---------------------------------------------------------------
+
+for (const rawLine of lines) {
+  // Keep original indentation (matters for code blocks), drop \r only.
+  const line = rawLine.replace(/\r$/, '');
+  const trimmed = line.trim();
+
+  // ## Section headers -------------------------------------------------------
+  if (isH2(trimmed)) {
+    const title = trimmed.replace(/^##\s+/, '').trim();
+    pushCurrentTool();
+
+    // The `## Guía Completa...` line right after the H1 is the document
+    // subtitle, not a category.
+    if (title === HERO_SUBTITLE) {
+      mode = 'header';
+      continue;
+    }
+
+    if (title.includes('TOP 20 HERRAMIENTAS')) {
+      mode = 'topTools';
+      continue;
+    }
+
+    // Every other H2 (including GLOSARIO) becomes a category so no
+    // content is silently dropped.
+    mode = 'category';
+    currentCategory = { title, content: [] };
+    currentBlock = null;
+    data.categories.push(currentCategory);
+    continue;
+  }
+
+  // ### Sub-section / tool headers -------------------------------------------
+  if (isH3(trimmed)) {
+    // Tool headings look like `### **#1: Manus IA** ⚡ 🚀`: strip the
+    // bold markers before testing for the `#N` ranking prefix.
+    const title = stripBold(trimmed.replace(/^###\s+/, ''));
+
+    if (mode === 'topTools' && /^#\d+/.test(title)) {
+      pushCurrentTool();
+      currentTool = { name: title, details: [], tags: [] };
+      continue;
+    }
+
+    if (mode === 'category' && currentCategory) {
+      currentBlock = { subtitle: title, text: [] };
+      currentCategory.content.push(currentBlock);
+      continue;
+    }
+
+    // H3 outside a known mode: fall through and keep it as content.
+  }
+
+  // Document header: H1 title + `**Key:** value` metadata lines --------------
+  if (mode === 'header') {
+    if (isH1(trimmed)) continue; // document title, already in hero.title
+    const meta = parseMetaFragment(trimmed);
+    if (meta) {
+      data.hero.metadata[meta.key] = meta.value;
+    }
+    continue;
+  }
+
+  // Tool body ----------------------------------------------------------------
+  if (mode === 'topTools' && currentTool) {
+    // Meta lines: `**Tipo:** ... | **Precio:** ...` and `**Rating:** ...`
+    if (trimmed.startsWith('**Tipo:**') || trimmed.startsWith('**Rating:**')) {
+      for (const fragment of trimmed.split('|')) {
+        const meta = parseMetaFragment(fragment);
+        if (meta) {
+          currentTool.tags.push(`${meta.key}: ${meta.value}`);
+        }
+      }
+      continue;
+    }
+
+    // Official link: `**Link:** https://...`
+    const linkMatch = trimmed.match(/^\*\*Link:\*\*\s*(\S+)/);
+    if (linkMatch) {
+      currentTool.url = linkMatch[1];
+      continue;
+    }
+
+    currentTool.details.push(line);
+    continue;
+  }
+
+  // Category body -------------------------------------------------------------
+  if (mode === 'category' && currentCategory) {
+    const block = ensureBlock();
+    if (block) {
+      block.text.push(line);
+    }
+  }
+}
+
+pushCurrentTool();
 
 fs.writeFileSync(outputPath, JSON.stringify(data, null, 2));
 
-console.log('Parsed content saved to src/data/content.json');
+console.log(`Parsed content saved to ${outputPath}`);
+console.log(
+  `  tools: ${data.topTools.length}, categories: ${data.categories.length}, ` +
+    `metadata keys: ${Object.keys(data.hero.metadata).length}`,
+);

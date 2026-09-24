@@ -1,8 +1,8 @@
 import React from 'react';
+// eslint-disable-next-line no-unused-vars -- false positive: `motion` is used as `<motion.div>` below
 import { motion } from 'framer-motion';
 import { MarkdownRenderer } from './MarkdownRenderer';
 import { ChevronDown, ChevronUp } from 'lucide-react';
-import { cn } from '../lib/utils';
 import { useState } from 'react';
 import { generateId } from '../utils/helpers';
 
@@ -29,7 +29,7 @@ export function Section({ title, content, index }) {
             >
                 <h2 id={`section-title-${sectionId}`} className="text-2xl font-bold text-white tracking-tight flex items-center gap-3">
                     <span className="w-1 h-8 bg-indigo-500 rounded-full inline-block" aria-hidden="true"></span>
-                    {title.replace(/^[0-9]+.\s*/, '').replace(/^[^\w]+/, '')}
+                    {title.replace(/^[0-9]+.\s*/, '')}
                 </h2>
                 {isOpen ? 
                     <ChevronUp className="text-slate-500" aria-hidden="true" /> : 

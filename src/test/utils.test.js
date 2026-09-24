@@ -31,8 +31,36 @@ describe('Utility Functions', () => {
       expect(formatToolName('#ChatGPT')).toBe('ChatGPT');
     });
 
+    it('should strip markdown bold and ranking prefixes', () => {
+      expect(formatToolName('**#1: Manus IA** ⚡ 🚀')).toBe('Manus IA ⚡ 🚀');
+      expect(formatToolName('#5-20: Resumen Rápido')).toBe('Resumen Rápido');
+    });
+
     it('should handle null/undefined', () => {
       expect(formatToolName(null)).toBe('Unknown Tool');
+    });
+  });
+
+  describe('generateId', () => {
+    it('should prefer an explicit id', () => {
+      expect(generateId({ id: 42 }, 0)).toBe('42');
+    });
+
+    it('should slugify the name when no id exists', () => {
+      expect(generateId({ name: 'Manus IA' }, 0)).toBe('manus-ia');
+    });
+
+    it('should fall back to the index', () => {
+      expect(generateId({}, 3)).toBe('item-3');
+    });
+  });
+
+  describe('getDefaultContent', () => {
+    it('should return a valid content structure', () => {
+      const defaults = getDefaultContent();
+      expect(validateContentData(defaults).valid).toBe(true);
+      expect(defaults.topTools).toEqual([]);
+      expect(defaults.categories).toEqual([]);
     });
   });
 

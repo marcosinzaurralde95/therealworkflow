@@ -1,16 +1,57 @@
-# React + Vite
+# IA Tools 2026 🤖
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Guía completa, detallada y exhaustiva de las **91+ mejores herramientas de Inteligencia Artificial para 2026**: comparativas, precios, casos de uso, roadmaps y recursos. Contenido en español.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+| Tecnología | Uso |
+|---|---|
+| React 19 + Vite 7 | UI framework + build tool |
+| Tailwind CSS 3 | Estilos (dark mode exclusivo) |
+| Framer Motion | Animaciones |
+| Lucide React | Iconografía |
+| react-markdown + remark-gfm | Renderizado de contenido Markdown |
 
-## React Compiler
+## Estructura
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+src/
+├── App.jsx              # Componente raíz: Layout > Hero > ToolGrid > Sections
+├── main.jsx / index.css # Entry point + design tokens (dark)
+├── components/          # Layout, Hero, ToolCard, ToolGrid, Section, MarkdownRenderer, ...
+├── data/
+│   ├── raw.md           # Fuente de verdad del contenido (Markdown)
+│   └── content.json     # Contenido parseado que consume la app (generado)
+├── hooks/               # useContentLoader, useDebounce, useDarkMode
+├── utils/               # Helpers + validación de datos
+└── test/                # Tests con Vitest
+scripts/
+└── parse-data.js        # Convierte raw.md -> content.json
+```
 
-## Expanding the ESLint configuration
+## Desarrollo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev      # servidor de desarrollo
+npm run build    # build de producción -> dist/
+npm run lint     # ESLint
+npm test         # Vitest (run único)
+npm run parse    # regenerar content.json desde raw.md
+```
+
+## Contenido
+
+El contenido vive en `src/data/raw.md`. Para actualizar la guía:
+
+1. Edita `src/data/raw.md` (secciones `##`, herramientas `### **#N: Nombre**` dentro de `TOP 20 HERRAMIENTAS`).
+2. Ejecuta `npm run parse` para regenerar `src/data/content.json`.
+3. Verifica con `npm run build`.
+
+## Despliegue
+
+Ver [DEPLOY.md](./DEPLOY.md). Sitio estático (`dist/`) listo para Netlify, Vercel o cualquier hosting estático.
+
+## Licencia
+
+Contenido bajo licencia [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

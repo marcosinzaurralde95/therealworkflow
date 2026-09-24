@@ -1,8 +1,8 @@
 
 import React from 'react';
+// eslint-disable-next-line no-unused-vars -- false positive: `motion` is used as `<motion.div>` below
 import { motion } from 'framer-motion';
-import { ArrowRight, Star, Cpu, Globe, ExternalLink } from 'lucide-react';
-import { cn } from '../lib/utils';
+import { Star, Cpu, ExternalLink } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { extractRating, extractPrice, formatToolName, generateId } from '../utils/helpers';
@@ -18,9 +18,6 @@ export function ToolCard({ tool, index }) {
     const handleViewAnalysis = () => {
         if (tool?.url) {
             window.open(tool.url, '_blank', 'noopener,noreferrer');
-        } else {
-            // Could open a modal or navigate to detail page in future
-            console.log('View analysis for:', tool?.name);
         }
     };
 
@@ -76,14 +73,16 @@ export function ToolCard({ tool, index }) {
                     <span className="text-xs text-slate-500 font-mono" aria-label={`Price: ${price}`}>
                         {price}
                     </span>
-                    <button 
-                        onClick={handleViewAnalysis}
-                        className="flex items-center gap-2 text-sm text-indigo-400 hover:text-indigo-300 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-slate-900 rounded"
-                        aria-label={`View detailed analysis for ${formattedName}`}
-                        type="button"
-                    >
-                        Ver análisis {tool?.url ? <ExternalLink size={16} aria-hidden="true" /> : <ArrowRight size={16} aria-hidden="true" />}
-                    </button>
+                    {tool?.url && (
+                        <button
+                            onClick={handleViewAnalysis}
+                            className="flex items-center gap-2 text-sm text-indigo-400 hover:text-indigo-300 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-slate-900 rounded"
+                            aria-label={`View detailed analysis for ${formattedName}`}
+                            type="button"
+                        >
+                            Ver análisis <ExternalLink size={16} aria-hidden="true" />
+                        </button>
+                    )}
                 </div>
             </div>
         </motion.div>

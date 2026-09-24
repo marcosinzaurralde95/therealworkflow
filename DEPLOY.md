@@ -1,39 +1,32 @@
 # Guía de Despliegue - IA Tools 2026
 
-Para publicar tu aplicación en internet de forma gratuita, usaremos **Vercel** o **Netlify**. Son las mejores opciones para este tipo de proyectos.
+El proyecto genera un sitio **estático** (`npm run build` → carpeta `dist/`), desplegable en cualquier hosting estático.
 
-## Opción 1: Vercel (Recomendada)
+## Opción 1: Netlify (recomendada)
 
-1.  **Login**: Ejecuta el siguiente comando en tu terminal:
-    ```bash
-    npx vercel login
-    ```
-    *   Deberás seleccionar tu proveedor (GitHub, GitLab, Email, etc.) y autorizar en el navegador.
+El repo incluye `netlify.toml` ya configurado (`command = "npm run build"`, `publish = "dist"`):
 
-2.  **Despliegue**: Una vez logueado, ejecuta:
-    ```bash
-    npx vercel
-    ```
-    *   Acepta las opciones por defecto (Yes, Yes, etc.).
+1. Conecta el repositorio en [Netlify](https://app.netlify.com/) (**Add new site → Import an existing project**).
+2. Netlify detecta el build command y la carpeta de publicación automáticamente.
+3. Cada push a `main` despliega de forma automática.
 
-3.  **Producción**: Para el dominio final, ejecuta:
-    ```bash
-    npx vercel --prod
-    ```
+Despliegue manual alternativo: ejecuta `npm run build` y arrastra la carpeta `dist` a [Netlify Drop](https://app.netlify.com/drop).
 
-## Opción 2: Netlify
+## Opción 2: Vercel
 
-1.  **Despliegue Manual**:
-    *   Ejecuta `npm run build` (ya lo hicimos).
-    *   Ve a [Netlify Drop](https://app.netlify.com/drop).
-    *   Arrastra la carpeta `dist` que se creó en tu proyecto.
+1. Instala la CLI una vez: `npm i -g vercel` (o conecta el repo desde el dashboard de Vercel).
+2. Ejecuta `vercel` para preview o `vercel --prod` para producción.
+3. Framework preset: **Vite** (build `npm run build`, output `dist`).
 
-## Opción 3: GitHub Pages (Si tienes cuenta de GitHub)
+## Opción 3: GitHub Pages
 
-1.  Crea un repositorio en GitHub.
-2.  Sube el código.
-3.  Configura GitHub Pages para leer de `gh-pages` branch o usa una acción de deploy.
+1. Ejecuta `npm run build`.
+2. Publica el contenido de `dist/` con cualquier action de GitHub Pages (p. ej. `actions/upload-pages-artifact` + `actions/deploy-pages`).
 
----
+## Verificación pre-deploy
 
-**Nota**: Yo intentaré ejecutar los comandos de Vercel por ti, pero necesitaré que interactúes con la ventana de login que se abra.
+```bash
+npm run lint   # sin errores
+npm test       # tests en verde
+npm run build  # genera dist/ correctamente
+```
