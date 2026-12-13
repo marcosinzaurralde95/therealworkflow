@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { extractRating, extractPrice, formatToolName, generateId, validateContentData, getDefaultContent } from '../utils/helpers';
+import { extractRating, extractPrice, formatToolName, validateContentData } from '../utils/helpers';
 
 describe('Utility Functions', () => {
   describe('extractRating', () => {

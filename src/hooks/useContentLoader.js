@@ -67,12 +67,9 @@ export function useDebounce(value, delay = 300) {
  * @returns {{ isDark: boolean, toggle: () => void }}
  */
 export function useDarkMode() {
-  const [isDark, setIsDark] = useState(true);
-
-  useEffect(() => {
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    setIsDark(prefersDark);
-  }, []);
+  const [isDark, setIsDark] = useState(() =>
+    typeof window === 'undefined' || window.matchMedia('(prefers-color-scheme: dark)').matches
+  );
 
   const toggle = () => setIsDark(prev => !prev);
 

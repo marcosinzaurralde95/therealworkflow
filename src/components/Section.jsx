@@ -1,8 +1,7 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion as Motion } from 'framer-motion';
 import { MarkdownRenderer } from './MarkdownRenderer';
 import { ChevronDown, ChevronUp } from 'lucide-react';
-import { cn } from '../lib/utils';
 import { useState } from 'react';
 import { generateId } from '../utils/helpers';
 
@@ -11,7 +10,7 @@ export function Section({ title, content, index }) {
     const sectionId = generateId({ name: title }, index);
 
     return (
-        <motion.div
+        <Motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
@@ -55,6 +54,6 @@ export function Section({ title, content, index }) {
                     ))}
                 </div>
             )}
-        </motion.div>
+        </Motion.div>
     );
 }

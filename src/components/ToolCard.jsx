@@ -1,8 +1,7 @@
 
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion as Motion } from 'framer-motion';
 import { ArrowRight, Star, Cpu, Globe, ExternalLink } from 'lucide-react';
-import { cn } from '../lib/utils';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { extractRating, extractPrice, formatToolName, generateId } from '../utils/helpers';
@@ -25,7 +24,7 @@ export function ToolCard({ tool, index }) {
     };
 
     return (
-        <motion.div
+        <Motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
@@ -86,6 +85,6 @@ export function ToolCard({ tool, index }) {
                     </button>
                 </div>
             </div>
-        </motion.div>
+        </Motion.div>
     );
 }
