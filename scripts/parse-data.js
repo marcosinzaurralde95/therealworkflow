@@ -23,9 +23,7 @@ const data = {
     glossary: []
 };
 
-let currentSection = null;
 let currentTool = null;
-let buffer = [];
 
 function parseMetadata(line) {
     const [key, value] = line.split(':').map(s => s.trim());
@@ -36,8 +34,6 @@ function parseMetadata(line) {
 
 let inTopTools = false;
 let inCategory = false;
-let categoryName = "";
-
 lines.forEach(line => {
     const trimmed = line.trim();
 
@@ -61,7 +57,6 @@ lines.forEach(line => {
         } else {
             inTopTools = false;
             inCategory = true;
-            categoryName = title.replace(/^[^\w]+/, ''); // Remove leading emojis/numbers
             data.categories.push({
                 title: title,
                 content: []
@@ -102,7 +97,7 @@ lines.forEach(line => {
             if (trimmed.includes('**Tipo:**')) {
                 const parts = trimmed.split('|');
                 parts.forEach(p => {
-                    const [k, v] = p.split(':');
+                    const [, v] = p.split(':');
                     if (v) currentTool.tags.push(v.trim());
                 });
             }

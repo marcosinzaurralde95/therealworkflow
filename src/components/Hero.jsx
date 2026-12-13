@@ -1,11 +1,11 @@
 
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion as Motion } from 'framer-motion';
 
 export function Hero({ title, subtitle, metadata }) {
     return (
         <section className="py-20 text-center space-y-6">
-            <motion.div
+            <Motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
@@ -19,9 +19,9 @@ export function Hero({ title, subtitle, metadata }) {
                 <p className="text-xl text-slate-400 max-w-2xl mx-auto">
                     {subtitle}
                 </p>
-            </motion.div>
+            </Motion.div>
 
-            <motion.div
+            <Motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.2, duration: 0.5 }}
@@ -33,7 +33,7 @@ export function Hero({ title, subtitle, metadata }) {
                         <span className="text-indigo-300">{value}</span>
                     </div>
                 ))}
-            </motion.div>
+            </Motion.div>
         </section>
     );
 }
